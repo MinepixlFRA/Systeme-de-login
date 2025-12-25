@@ -1,0 +1,49 @@
+<section>
+    <div class="container mt-4">
+        <div id="flex-container">
+            <img src="/uploads/profil_picture/default.png" class="rounded float-start w-25 h-25" alt="...">
+            <div id="void"></div>
+            <div class="" id="forms">
+                <h2><%= user.name %></h2>
+                <p><%= user.email %></p>
+                <form method="post" action="/upload/profilpicture" class="" enctype="multipart/form-data">
+                    <label for="formFile" class="form-label">Upload new profil picture</label>
+                    <input class="form-control inline" type="file" id="formFile" accept="image/*" name="profilpicture" required>
+                    <input type="submit" value="Upload">
+                </form>
+                <form action="" id="scoreForm">
+                    <label for="score">Score</label>
+                    <div class="input-group">
+                        <input type="text" class="form-control" id="score" name="score" required>
+                        <span class="input-group-text"><input type="submit" value="Upload"></span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* border: 1px solid red; */
+    }
+    #flex-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    #flex-container > img {
+        flex-grow: 1;
+    }
+    #forms {
+        flex-grow: 5;
+        width: 50%;
+        margin: 10px;
+    }
+    #scoreForm {
+        max-width: 200px;
+    }
+</style>
+<% script = `<script src=""></script>` %>
